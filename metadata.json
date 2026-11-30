@@ -1,0 +1,6 @@
+{
+  "name": "LinguaFlow",
+  "description": "Neural language translation workspace with auto-detection, phonetic pronunciation guides, grammar insights, voice dictation, and text-to-speech.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
